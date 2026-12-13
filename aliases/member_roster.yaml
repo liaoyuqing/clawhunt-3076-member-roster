@@ -1,0 +1,59 @@
+# 会员名册列名别名表（source_type=member_roster）
+# 同一规范键命中多个表头列时，按本文件顺序取第一个；未列出的表头进 unmapped_columns。
+source_type: member_roster
+version: 1
+columns:
+  company_name:
+    - 企业名称
+    - 公司名称
+    - 会员企业
+    - 单位名称
+    - 客户名称
+  uscc:
+    - 统一社会信用代码
+    - 信用代码
+    - 社会信用代码
+    - 税号
+  tier:
+    - 会员等级
+    - 会员类型
+    - 级别
+    - 套餐
+  joined_on:
+    - 入会日期
+    - 入驻日期
+    - 加入时间
+  expires_on:
+    - 到期日期
+    - 会员到期
+    - 截止日期
+  status:
+    - 会员状态
+  seat_no:
+    - 工位号
+    - 房号
+    - 位置
+  industry:
+    - 所属行业
+    - 行业
+    - 赛道
+  headcount:
+    - 企业人数
+    - 规模
+    - 员工数
+  contact_name:
+    - 联系人
+  contact_title:
+    - 职务
+  contact_mobile:
+    - 手机
+  contact_email:
+    - 邮箱
+  contact_wechat:
+    - 微信号
+  account_manager:
+    - 客户经理
+    - 运营对接人
+    - 招商负责人
+  remarks:
+    - 备注

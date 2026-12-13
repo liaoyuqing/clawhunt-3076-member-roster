@@ -1,0 +1,65 @@
+# 行业同义词 → 国民经济行业分类（GB/T 4754-2017）门类代码（单字母）
+# 匹配规则：命中最长关键词；都未命中时保留原文并记 INDUSTRY_UNMAPPED。
+version: 1
+standard: GB/T 4754-2017
+categories:
+  - code: A
+    name: 农、林、牧、渔业
+    keywords: [农业, 种植, 养殖, 林业, 渔业]
+  - code: B
+    name: 采矿业
+    keywords: [采矿, 矿产, 石油开采]
+  - code: C
+    name: 制造业
+    keywords: [制造, 装备, 储能, 新材料, 智能制造, 新能源储能, 新能源装备]
+  - code: D
+    name: 电力、热力、燃气及水生产和供应业
+    keywords: [电力, 热力, 燃气, 能源管理, 新能源]
+  - code: E
+    name: 建筑业
+    keywords: [建筑, 工程施工]
+  - code: F
+    name: 批发和零售业
+    keywords: [批发, 零售, 商贸]
+  - code: G
+    name: 交通运输、仓储和邮政业
+    keywords: [物流, 运输, 仓储, 快递]
+  - code: H
+    name: 住宿和餐饮业
+    keywords: [餐饮, 住宿, 酒店]
+  - code: I
+    name: 信息传输、软件和信息技术服务业
+    keywords: [软件, 信息技术, 互联网, 数据服务, 大数据, 人工智能]
+  - code: J
+    name: 金融业
+    keywords: [金融, 投资, 保险, 基金]
+  - code: K
+    name: 房地产业
+    keywords: [房地产, 物业]
+  - code: L
+    name: 租赁和商务服务业
+    keywords: [商务服务, 咨询, 租赁, 人力资源, 供应链, 会展, 旅游]
+  - code: M
+    name: 科学研究和技术服务业
+    keywords: [科研, 技术服务, 检测, 工业设计, 科技服务]
+  - code: N
+    name: 水利、环境和公共设施管理业
+    keywords: [水利, 环境, 公共设施]
+  - code: O
+    name: 居民服务、修理和其他服务业
+    keywords: [居民服务, 维修, 家政]
+  - code: P
+    name: 教育
+    keywords: [教育, 培训]
+  - code: Q
+    name: 卫生和社会工作
+    keywords: [医疗, 卫生, 医药, 生物医药, 社会工作]
+  - code: R
+    name: 文化、体育和娱乐业
+    keywords: [文化, 传媒, 体育, 娱乐, 创意]
+  - code: S
+    name: 公共管理、社会保障和社会组织
+    keywords: [公共管理, 社会保障]
+  - code: T
+    name: 国际组织
+    keywords: [国际组织]

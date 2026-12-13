@@ -1,0 +1,21 @@
+# 会员等级同义词 → tier_code（会员 CRM 的 tier_code 枚举）
+version: 1
+tier_codes:
+  ESSENTIAL:
+    - 基础版
+    - 基础会员
+    - 入门版
+    - 普通会员
+  STANDARD:
+    - 标准版
+    - 标准会员
+    - 银卡
+  PREMIUM:
+    - 高级版
+    - 高级会员
+    - 金卡
+  ENTERPRISE:
+    - 企业版
+    - 钻石卡
+    - 旗舰版
+    - 集团版

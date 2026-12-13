@@ -1,0 +1,36 @@
+﻿# 逐行比对：预演结果 vs 预期答案
+actual=out/preview.json
+expected=fixtures/member_roster_expected.json
+actual_rows=30
+expected_rows=30
+line 01 equal
+line 02 equal
+line 03 equal
+line 04 equal
+line 05 equal
+line 06 equal
+line 07 equal
+line 08 equal
+line 09 equal
+line 10 equal
+line 11 equal
+line 12 equal
+line 13 equal
+line 14 equal
+line 15 equal
+line 16 equal
+line 17 equal
+line 18 equal
+line 19 equal
+line 20 equal
+line 21 equal
+line 22 equal
+line 23 equal
+line 24 equal
+line 25 equal
+line 26 equal
+line 27 equal
+line 28 equal
+line 29 equal
+line 30 equal
+diff=0 rows=30
