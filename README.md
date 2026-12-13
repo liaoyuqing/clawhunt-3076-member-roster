@@ -21,7 +21,7 @@ fixtures/member_roster_30rows.csv 30 行虚构名册
 fixtures/member_roster_expected.json 30 行预期答案（每行一个 JSON 对象）
 fixtures/member_roster_boundary_5rows.csv 5 行边界数据与对应预期答案
 tests/test_member_roster.py       67 条用例（含 AC 逐条断言与参数化边界）
-docs/checks/                      命令输出日志（每条 AC 一份）
+docs/checks/                      命令输出日志（每条 AC 一份；干净 clone 复核日志留在交付目录，不进仓库）
 docs/evidence/ac5-preview.diff    AC5 逐行比对结果
 ```
 

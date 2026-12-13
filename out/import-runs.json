@@ -1,0 +1,72 @@
+{
+  "import_date": "2026-11-20",
+  "runs": [
+    {
+      "run": 1,
+      "stored": {
+        "companies": 29,
+        "contacts": 32,
+        "memberships": 29
+      },
+      "summary": {
+        "created_companies": 29,
+        "created_contacts": 32,
+        "created_memberships": 29,
+        "issue_counts": {
+          "COMPANY_NAME_MULTI": 1,
+          "CONTACT_SPLIT_MISMATCH": 1,
+          "EMAIL_INVALID": 1,
+          "HEADCOUNT_UNPARSED": 1,
+          "INDUSTRY_UNMAPPED": 1,
+          "STAFF_UNMATCHED": 1,
+          "STATUS_UNDERIVABLE": 1,
+          "STATUS_UNKNOWN": 1,
+          "USCC_INVALID": 1
+        },
+        "reused_companies": 1,
+        "reused_contacts": 1,
+        "reused_memberships": 1,
+        "rows": 30,
+        "skipped_rows": 0
+      },
+      "transactions": {
+        "committed": 30,
+        "rolled_back": 0
+      }
+    },
+    {
+      "run": 2,
+      "stored": {
+        "companies": 29,
+        "contacts": 32,
+        "memberships": 29
+      },
+      "summary": {
+        "created_companies": 0,
+        "created_contacts": 0,
+        "created_memberships": 0,
+        "issue_counts": {
+          "COMPANY_NAME_MULTI": 1,
+          "CONTACT_SPLIT_MISMATCH": 1,
+          "EMAIL_INVALID": 1,
+          "HEADCOUNT_UNPARSED": 1,
+          "INDUSTRY_UNMAPPED": 1,
+          "STAFF_UNMATCHED": 1,
+          "STATUS_UNDERIVABLE": 1,
+          "STATUS_UNKNOWN": 1,
+          "USCC_INVALID": 1
+        },
+        "reused_companies": 30,
+        "reused_contacts": 33,
+        "reused_memberships": 30,
+        "rows": 30,
+        "skipped_rows": 0
+      },
+      "transactions": {
+        "committed": 60,
+        "rolled_back": 0
+      }
+    }
+  ],
+  "source_type": "member_roster"
+}

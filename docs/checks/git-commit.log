@@ -1,0 +1,45 @@
+﻿[main 85927cb] feat: member roster mapper (S2-IMP-017) with fixtures, tests and evidence logs
+ Date: Sun Dec 13 22:25:24 2026 +0800
+ 42 files changed, 2454 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 aliases/member_roster.yaml
+ create mode 100644 assets.json
+ create mode 100644 conftest.py
+ create mode 100644 docs/checks/ac1-readme-coverage.log
+ create mode 100644 docs/checks/ac2-contact-split.log
+ create mode 100644 docs/checks/ac3-status-derived.log
+ create mode 100644 docs/checks/ac4-staff-unmatched.log
+ create mode 100644 docs/checks/ac5-compare.log
+ create mode 100644 docs/checks/ac5-preview-run.log
+ create mode 100644 docs/checks/git-commit.log
+ create mode 100644 docs/checks/import-twice.log
+ create mode 100644 docs/checks/pytest-full.log
+ create mode 100644 docs/checks/pytest-quiet.log
+ create mode 100644 docs/evidence/ac5-preview.diff
+ create mode 100644 fixtures/member_roster_30rows.csv
+ create mode 100644 fixtures/member_roster_boundary_5rows.csv
+ create mode 100644 fixtures/member_roster_boundary_expected.json
+ create mode 100644 fixtures/member_roster_expected.json
+ create mode 100644 importers/__init__.py
+ create mode 100644 importers/aliases.py
+ create mode 100644 importers/base.py
+ create mode 100644 importers/cleaning.py
+ create mode 100644 importers/issues.py
+ create mode 100644 importers/mappers/__init__.py
+ create mode 100644 importers/mappers/member_roster.py
+ create mode 100644 importers/pipeline.py
+ create mode 100644 importers/ports.py
+ create mode 100644 importers/stubs.py
+ create mode 100644 importers/synonyms.py
+ create mode 100644 pytest.ini
+ create mode 100644 requirements.txt
+ create mode 100644 scripts/__init__.py
+ create mode 100644 scripts/check_readme_coverage.py
+ create mode 100644 scripts/compare_expected.py
+ create mode 100644 scripts/import_roster.py
+ create mode 100644 scripts/preview.py
+ create mode 100644 synonyms/industry_synonyms.yaml
+ create mode 100644 synonyms/tier_synonyms.yaml
+ create mode 100644 tests/test_member_roster.py

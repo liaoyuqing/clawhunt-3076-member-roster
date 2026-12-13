@@ -9,3 +9,5 @@ session-id.txt
 assets.json
 REVIEW.md
 docs/checks/git-commit.log
+docs/checks/clean-clone.log
+clean/
