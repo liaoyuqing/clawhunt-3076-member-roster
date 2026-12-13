@@ -1,0 +1,7 @@
+﻿source_type=member_roster
+import_date=2026-11-20
+rows=4
+skipped_rows=1
+unmapped_columns=-
+issue_counts={"CONTACT_SPLIT_MISMATCH": 1, "STAFF_UNMATCHED": 1, "STATUS_UNDERIVABLE": 1}
+out=out/boundary-preview.json
